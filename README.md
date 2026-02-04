@@ -1,6 +1,6 @@
-# Raploard Official Website
+# Graceboy Official Website
 
-The official website for Afrobeats Superstar **Raploard**, built with modern web technologies to deliver a premium, high-performance experience.
+The official website for Afrobeats Superstar **Graceboy Micl**, built with modern web technologies to deliver a premium, high-performance experience.
 
 ## 🚀 Features
 

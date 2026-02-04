@@ -10,7 +10,7 @@ export function SonicVault() {
   const audioRef = useRef<HTMLAudioElement>(null);
 
   // Audio Source - User needs to drop this file in public folder
-  const AUDIO_SRC = "/carry-go.mp3";
+  const AUDIO_SRC = "/corrolate.mp3";
 
   useEffect(() => {
     const audio = audioRef.current;
@@ -71,7 +71,7 @@ export function SonicVault() {
             <div className="relative group">
               <div className="w-20 h-20 rounded-lg overflow-hidden border border-white/10 shadow-[0_0_15px_rgba(255,215,0,0.1)]">
                 <img
-                  src="/carry-go.jpg"
+                  src="/corrolate.webp"
                   alt="Carry Go Art"
                   className={`w-full h-full object-cover transition-transform duration-[3s] ${
                     isPlaying ? "scale-110" : "scale-100"
@@ -92,7 +92,7 @@ export function SonicVault() {
                 </p>
               </div>
               <h3 className="text-2xl font-header font-bold text-white uppercase tracking-tight">
-                Carry Go <span className="text-brand-gold">.mp3</span>
+                Corrolate <span className="text-brand-gold">.mp3</span>
               </h3>
               <p className="text-sm text-gray-400 font-mono hidden md:block">
                 GRACEBOY • EXCLUSIVE PREMIERE

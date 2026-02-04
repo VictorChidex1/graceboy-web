@@ -119,19 +119,19 @@ export function Hero() {
         <img
           src="/graceboy-hero.webp"
           alt="Graceboy Hero"
-          className="h-full w-full object-cover object-[10%_20%] opacity-80"
+          className="h-full w-full object-cover object-[55%_center] md:object-[10%_20%] opacity-80"
         />
         {/* Gradient Overlays */}
         <div className="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-r from-brand-dark via-brand-dark/80 via-40% to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-brand-dark/90 md:bg-gradient-to-r md:from-brand-dark md:via-brand-dark/80 md:via-40% md:to-transparent" />
       </motion.div>
 
       {/* --- LAYER 3: PARALLAX CONTENT --- */}
       <motion.div
-        className="relative z-10 flex h-full w-full items-center px-6 container mx-auto"
+        className="relative z-10 flex h-full w-full items-end md:items-center pb-20 md:pb-0 px-6 container mx-auto"
         style={{ x: textX, y: textY }}
       >
-        <div className="max-w-2xl space-y-8 mt-20 md:mt-0">
+        <div className="max-w-2xl space-y-8 md:mt-0">
           {/* Kinetic Typography with Cinematic Reveal */}
           <motion.div
             variants={containerVariants}
@@ -232,7 +232,7 @@ export function Hero() {
       <VideoModal
         isOpen={isVideoOpen}
         onClose={() => setIsVideoOpen(false)}
-        videoId="mr6xYQrywnU"
+        videoId="VDDXM_LBhYY"
       />
     </div>
   );
