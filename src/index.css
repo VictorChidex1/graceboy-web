@@ -34,8 +34,12 @@
     --radius: 0.5rem;
   }
 
+  html {
+    @apply bg-[#09090b];
+  }
+
   body {
-    @apply bg-[#09090b] text-white font-body antialiased selection:bg-[#ffd700] selection:text-[#09090b] overflow-x-hidden;
+    @apply bg-[#09090b] text-white font-body antialiased selection:bg-[#ffd700] selection:text-[#09090b] overflow-x-hidden min-h-[100dvh];
   }
 
   h1,
@@ -89,13 +93,8 @@
   }
 }
 
-
-
 @layer base {
   * {
     @apply border-border;
-  }
-  body {
-    @apply bg-background text-foreground;
   }
 }
